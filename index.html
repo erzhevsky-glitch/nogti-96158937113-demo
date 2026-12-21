@@ -44,7 +44,7 @@
  .s-bar__brand{font-size:.95rem}
  }
  </style>
-</head>
+<style>#nail-extras[hidden]{display:none}.s-widget .s-chip--row b,.s-widget .s-check b{text-align:right}.s-widget .s-chip--row small,.s-widget .s-check small{display:block;font-size:.7rem;font-weight:500}.s-widget .s-note a{text-decoration:underline}</style></head>
 <body class="s-prod" id="top" data-tg="" data-max="">
 <header class="s-bar" data-s-bar>
   <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Ты, я и ногти</a>
@@ -63,7 +63,7 @@
       <p class="s-rating"><b>5,0</b> на Яндекс.Картах · 57 отзывов</p>
       <figure class="s-hero__photo"><img class="" src="assets/ty-0.webp" alt="Маникюр с полупрозрачным покрытием" loading="lazy" decoding="async"></figure>
     </div>
-    <div class="s-hero__widget" id="widget"><div class="s-widget"><h2 class="s-widget__title">Запись в студию</h2><p>Выберите услугу и время в DIKIDI.</p><div class="s-send"><a class="s-btn s-btn--wide" href="https://dikidi.net/1626157">Открыть онлайн-запись</a></div></div></div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-calc data-base="0" data-per="{}" data-message="{выбор} · {итого}" onsubmit="return false"><h2 class="s-widget__title">Рассчитайте стоимость визита</h2><fieldset><legend>Услуга</legend><div class="s-chips s-chips--col"><label class="s-chip s-chip--row"><input type="radio" name="service" value="0" checked data-label="Пилочный маникюр с покрытием" data-price="2500" data-extras="yes" data-example="no"><span>Пилочный маникюр с покрытием</span><b>2 500 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="1" data-label="Пилочный японский маникюр" data-price="2150" data-extras="yes" data-example="no"><span>Пилочный японский маникюр</span><b>2 150 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="2" data-label="Мужской маникюр" data-price="1400" data-extras="no" data-example="no"><span>Мужской маникюр</span><b>1 400 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="3" data-label="Мужской педикюр" data-price="2300" data-extras="no" data-example="no"><span>Мужской педикюр</span><b>2 300 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="4" data-label="Обработка стоп" data-price="750" data-extras="no" data-example="no"><span>Обработка стоп</span><b>750 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="5" data-label="Коррекция и окрашивание бровей" data-price="1500" data-extras="no" data-example="yes"><span>Коррекция и окрашивание бровей</span><b>1 500 ₽<small> пример</small></b></label></div></fieldset><fieldset id="nail-extras"><legend>Дополнения к маникюру</legend><label class="s-check"><input type="checkbox" name="extra0" data-label="Снятие покрытия" data-price="300"><span>Снятие покрытия</span><b>+300 ₽ <small>пример</small></b></label><label class="s-check"><input type="checkbox" name="extra1" data-label="Простой дизайн" data-price="500"><span>Простой дизайн</span><b>+500 ₽ <small>пример</small></b></label></fieldset><p class="s-total"><span id="nail-total-label">Ориентир</span><b data-s-total>–</b></p><p class="s-note">Базовые цены указаны по карточке студии. Позиции с пометкой «пример» нужно уточнить в DIKIDI. <a href="https://yandex.com/maps/org/you_me_and_nails/96158937113/prices/" target="_blank" rel="noopener">Прайс на Яндекс Картах</a>.</p><div class="s-send"><a class="s-btn s-btn--wide" href="https://dikidi.net/1626157">Выбрать время в DIKIDI</a></div></form></div>
     <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/ty-0.webp" alt="Маникюр с полупрозрачным покрытием" decoding="async" fetchpriority="high"></figure>
   </section>
 
@@ -71,15 +71,8 @@
 
   <section class="s-section s-reveal" id="prices">
     <header class="s-section__head"><h2>Услуги</h2></header>
-    <div class="s-board"><div class="s-board__group">
-      
-      <ul class="s-board__list">
-        <li class="s-board__row"><span class="s-board__name">Пилочный маникюр с покрытием</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 500 ₽</span></li>
-        <li class="s-board__row"><span class="s-board__name">Педикюр</span></li>
-        <li class="s-board__row"><span class="s-board__name">Коррекция и окрашивание бровей</span></li>
-      </ul>
-    </div></div>
-    <p class="s-note">Стоимость пилочного маникюра указана в карточке на Яндекс Картах.</p>
+    <div class="s-board"><ul class="s-board__list"><li class="s-board__row"><span class="s-board__name">Пилочный маникюр с покрытием</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 500 ₽</span></li><li class="s-board__row"><span class="s-board__name">Пилочный японский маникюр</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 150 ₽</span></li><li class="s-board__row"><span class="s-board__name">Мужской маникюр</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 400 ₽</span></li><li class="s-board__row"><span class="s-board__name">Мужской педикюр</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 300 ₽</span></li><li class="s-board__row"><span class="s-board__name">Обработка стоп</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">750 ₽</span></li><li class="s-board__row"><span class="s-board__name">Коррекция и окрашивание бровей</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 500 ₽ · пример</span></li></ul></div></div>
+    <p class="s-note">Базовые цены сверены с карточкой на Яндекс Картах. Позицию с пометкой «пример» уточните при записи.</p>
   </section>
 
   
@@ -118,6 +111,6 @@
 </main>
 <footer class="s-foot"><p>Ты, я и ногти · Самара</p><p>Демонстрационная версия сайта</p></footer>
 <nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Записаться</a><a class="s-btn s-btn--ghost" href="tel:+79370606255">Позвонить</a></nav>
-<script src="style.js" defer></script>
+<script>const visitForm=document.querySelector("[data-s-calc]");const visitExtras=visitForm.querySelector("#nail-extras");function syncVisitOptions(){const service=visitForm.querySelector("[name=service]:checked");visitExtras.hidden=service.dataset.extras!=="yes";if(visitExtras.hidden){visitExtras.querySelectorAll("input").forEach(input=>{input.checked=false;input.disabled=true;});}else{visitExtras.querySelectorAll("input").forEach(input=>{input.disabled=false;});}document.querySelector("#nail-total-label").textContent=service.dataset.example==="yes"||Boolean(visitExtras.querySelector(":checked"))?"Пример расчёта":"Ориентир по прайсу";}visitForm.addEventListener("input",syncVisitOptions,true);syncVisitOptions();</script><script src="style.js" defer></script>
 </body>
 </html>
